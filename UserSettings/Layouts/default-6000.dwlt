@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2494
     height: 1480
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Scene
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -625,7 +625,7 @@ MonoBehaviour:
     m_OverlaysVisible: 1
     m_DynamicPanelBehavior: 0
   m_SearchFilter:
-    m_NameFilter: 
+    m_NameFilter: input
     m_ClassNames: []
     m_AssetLabels: []
     m_AssetBundleNames: []
@@ -635,17 +635,17 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Tiles
+    - Assets/Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
-    m_OriginalText: 
+    m_OriginalText: input
     m_ImportLogFlags: 0
     m_FilterByTypeIntersection: 0
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Tiles
+  - Assets/Scenes
   m_LastFoldersGridSize: -1
   m_LastProjectPath: /home/nova/school/cs-270/new
   m_LockTracker:
@@ -654,16 +654,14 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 57646
+    - m_Data: 57540
     m_LastClickedID:
-      m_Data: 57646
+      m_Data: 57540
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 57090
     - m_Data: 57092
     - m_Data: 57094
     - m_Data: 57096
-    - m_Data: 57098
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -696,11 +694,9 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 57090
     - m_Data: 57092
     - m_Data: 57094
     - m_Data: 57096
-    - m_Data: 57098
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -729,7 +725,7 @@ MonoBehaviour:
   m_ListAreaState:
     m_SelectedInstanceIDs: []
     m_LastClickedInstanceID: 0
-    m_HadKeyboardFocusLastEvent: 0
+    m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -748,7 +744,7 @@ MonoBehaviour:
       m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 5}
+      m_ClientGUIView: {fileID: 0}
     m_CreateAssetUtility:
       m_EndAction: {fileID: 0}
       m_InstanceID: 0
@@ -858,7 +854,18 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
+      - m_Data: -22942
+      - m_Data: -18618
+      - m_Data: -15746
+      - m_Data: -15284
+      - m_Data: -11728
+      - m_Data: -10944
+      - m_Data: -10312
       - m_Data: -1316
+      - m_Data: 66042
+      - m_Data: 74318
+      - m_Data: 75532
+      - m_Data: 81922
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -876,7 +883,7 @@ MonoBehaviour:
         m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
-        m_ClientGUIView: {fileID: 4}
+        m_ClientGUIView: {fileID: 0}
       m_SearchString: 
     m_ExpandedScenes: []
     m_CurrenRootInstanceID: 0
@@ -1396,9 +1403,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 99.874306, y: 44.611824, z: -0.88668036}
+    m_Target: {x: 32.658875, y: -1.0240923, z: -0.49325284}
     speed: 2
-    m_Value: {x: 99.874306, y: 44.611824, z: -0.88668036}
+    m_Value: {x: 32.658875, y: -1.0240923, z: -0.49325284}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1448,9 +1455,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 98.66778
+    m_Target: 23.115747
     speed: 2
-    m_Value: 98.66778
+    m_Value: 23.115747
   m_Ortho:
     m_Target: 1
     speed: 2
